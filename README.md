@@ -96,7 +96,7 @@ class Monai:
              "devops": ["Git", "Docker", "Linux"],
              "databases": ["PostgreSQL", "MySQL"]}
     current_focus = "LLM Inference Optimization (vLLM/CUDA) & Multimodal CV Research"
-    fun_fact = "Roofline-first benchmarking across CUDA, MetaX C500 & vLLM"
+    fun_fact = "Roofline-first benchmarking across CUDA, MetaX C550 & vLLM"
 ```
 
 <hr>
